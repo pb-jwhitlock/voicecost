@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-11-28",
+  "vs": "2026-11-27",
+  "changes": [
+   {
+    "type": "price",
+    "key": "cartesia|stt|Ink (Scale plan)",
+    "old": 0.0065,
+    "new": 0.006667,
+    "old_high": null,
+    "new_high": null,
+    "pct": 2.6
+   }
+  ]
+ },
+ {
   "date": "2026-11-27",
   "vs": "2026-11-26",
   "changes": [
