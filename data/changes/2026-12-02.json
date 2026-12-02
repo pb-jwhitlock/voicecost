@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-02",
+ "vs": "2026-11-30",
+ "changes": [
+  {
+   "type": "status",
+   "key": "openai|agent|gpt-live-1 (speech-to-speech)",
+   "old": "verified",
+   "new": "unknown",
+   "old_price": 0.05,
+   "new_price": null
+  },
+  {
+   "type": "price",
+   "key": "gladia|stt|Real-time",
+   "old": 0.012347,
+   "new": 0.012361,
+   "old_high": null,
+   "new_high": null,
+   "pct": 0.1
+  },
+  {
+   "type": "price",
+   "key": "gladia|stt|Solaria-3 async",
+   "old": 0.002905,
+   "new": 0.002909,
+   "old_high": null,
+   "new_high": null,
+   "pct": 0.1
+  }
+ ]
+}
