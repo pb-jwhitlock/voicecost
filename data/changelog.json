@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-04",
+  "vs": "2026-12-03",
+  "changes": [
+   {
+    "type": "status",
+    "key": "gladia|stt|Real-time",
+    "old": "verified",
+    "new": "unknown",
+    "old_price": 0.012303,
+    "new_price": null
+   },
+   {
+    "type": "price",
+    "key": "gladia|stt|Solaria-3 async",
+    "old": 0.002895,
+    "new": 0.00288,
+    "old_high": null,
+    "new_high": null,
+    "pct": -0.5
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "vs": "2026-12-02",
   "changes": [
