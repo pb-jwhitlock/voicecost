@@ -1,10 +1,10 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T18:34:18-05:00",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T16:44:12-05:00",
  "fx": {
-  "EUR_USD": 1.0865,
+  "EUR_USD": 1.0846,
   "source": "https://api.frankfurter.app (ECB reference rates)",
-  "date": "2026-12-07"
+  "date": "2026-12-08"
  },
  "vendors": [
   {
@@ -354,7 +354,7 @@
    "tier": "Pay as you go",
    "headline": true,
    "source_url": "https://vapi.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -376,7 +376,7 @@
    "tier": "Pay as you go",
    "headline": true,
    "source_url": "https://www.retellai.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -398,7 +398,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.retellai.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -420,7 +420,7 @@
    "tier": "Start",
    "headline": true,
    "source_url": "https://www.bland.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -442,7 +442,7 @@
    "tier": "Build",
    "headline": false,
    "source_url": "https://www.bland.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -464,7 +464,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://synthflow.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/year minimum",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -472,9 +472,9 @@
    "price_native_high": null,
    "price": null,
    "price_high": null,
-   "status": "no_rate",
-   "reason": "Published price is not a per-unit rate",
-   "evidence": "Synthflow has no free plan or trial and no rate by the minute. Synthflow is built",
+   "status": "unknown",
+   "reason": "Price not found on page (layout changed or not published)",
+   "evidence": null,
    "note": "No price is published. The page says Synthflow is sold as an annual enterprise agreement with no per-minute rate. Until Oct 29, 2026 it listed a $30,000/year contract minimum; that figure is gone.",
    "scope": "all-in"
   },
@@ -486,7 +486,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://elevenlabs.io/pricing/api",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -508,7 +508,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://elevenlabs.io/pricing/api",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -530,7 +530,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://elevenlabs.io/pricing/api",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -552,7 +552,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://elevenlabs.io/pricing/api",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1K chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -574,7 +574,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://elevenlabs.io/pricing/api",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1K chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -596,7 +596,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://elevenlabs.io/pricing/api",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1K chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -618,7 +618,7 @@
    "tier": "Pay as you go",
    "headline": true,
    "source_url": "https://deepgram.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -640,7 +640,7 @@
    "tier": "Pay as you go",
    "headline": true,
    "source_url": "https://deepgram.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -662,7 +662,7 @@
    "tier": "Pay as you go",
    "headline": false,
    "source_url": "https://deepgram.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -684,7 +684,7 @@
    "tier": "Pay as you go",
    "headline": true,
    "source_url": "https://deepgram.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1K chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -706,7 +706,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://cartesia.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -728,7 +728,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://cartesia.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "plan $/credits",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -750,7 +750,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://cartesia.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "plan $/credits",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -772,7 +772,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://cartesia.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -794,7 +794,7 @@
    "tier": "Pay as you go",
    "headline": true,
    "source_url": "https://www.ultravox.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -816,7 +816,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://livekit.io/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -838,7 +838,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://platform.openai.com/docs/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -860,7 +860,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://platform.openai.com/docs/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -882,7 +882,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://platform.openai.com/docs/pricing.md",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -904,7 +904,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://platform.openai.com/docs/pricing.md",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -926,7 +926,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://developers.openai.com/api/docs/models/tts-1",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -948,7 +948,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://developers.openai.com/api/docs/models/tts-1-hd",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -970,7 +970,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.assemblyai.com/pricing.md",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -992,7 +992,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.assemblyai.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1014,7 +1014,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.assemblyai.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1036,7 +1036,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.assemblyai.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1058,7 +1058,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://cloud.google.com/speech-to-text/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1080,7 +1080,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://cloud.google.com/speech-to-text/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1102,7 +1102,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://cloud.google.com/text-to-speech/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1124,7 +1124,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://cloud.google.com/text-to-speech/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1146,7 +1146,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://cloud.google.com/text-to-speech/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1168,7 +1168,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://aws.amazon.com/transcribe/pricing/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1190,7 +1190,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://aws.amazon.com/transcribe/pricing/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1212,7 +1212,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://aws.amazon.com/polly/pricing/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1234,7 +1234,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://aws.amazon.com/polly/pricing/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1256,7 +1256,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://aws.amazon.com/polly/pricing/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1278,7 +1278,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1300,7 +1300,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1322,7 +1322,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1344,7 +1344,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.speechmatics.com/pricing.md",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1366,7 +1366,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.speechmatics.com/pricing.md",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1388,7 +1388,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.speechmatics.com/pricing.md",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1410,7 +1410,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.speechmatics.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1K chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1432,7 +1432,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.rev.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1454,7 +1454,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.rev.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1476,7 +1476,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.gladia.io/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "\u20ac/hr",
    "currency": "EUR",
    "norm_unit": "USD/min",
@@ -1498,13 +1498,13 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.gladia.io/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "\u20ac/hr",
    "currency": "EUR",
    "norm_unit": "USD/min",
    "price_native": 0.16,
    "price_native_high": null,
-   "price": 0.002897,
+   "price": 0.002892,
    "price_high": null,
    "status": "verified",
    "reason": null,
@@ -1512,8 +1512,8 @@
    "note": null,
    "scope": null,
    "fx": {
-    "EUR_USD": 1.0865,
-    "date": "2026-12-07"
+    "EUR_USD": 1.0846,
+    "date": "2026-12-08"
    }
   },
   {
@@ -1524,7 +1524,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://soniox.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1546,7 +1546,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://soniox.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1568,7 +1568,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M UTF-8 bytes",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1590,7 +1590,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1612,7 +1612,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://inworld.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1634,7 +1634,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://inworld.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1656,7 +1656,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://inworld.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/hr",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1678,7 +1678,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.rime.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min (~1K chars)",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1700,7 +1700,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.rime.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min (~1K chars)",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1722,7 +1722,7 @@
    "tier": null,
    "headline": false,
    "source_url": "https://www.rime.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/min",
    "currency": "USD",
    "norm_unit": "USD/min",
@@ -1744,7 +1744,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://play.ht/pricing/",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1766,7 +1766,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.hume.ai/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1K chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1788,7 +1788,7 @@
    "tier": null,
    "headline": true,
    "source_url": "https://www.lmnt.com/pricing",
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "native_unit": "$/1M chars",
    "currency": "USD",
    "norm_unit": "USD/1M chars",
@@ -1848,19 +1848,19 @@
   }
  ],
  "fetch": {
-  "vapi": {
-   "url": "https://vapi.ai/pricing",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://vapi.ai/pricing"
-  },
   "elevenlabs": {
    "url": "https://elevenlabs.io/pricing/api",
    "ok": true,
    "status": 200,
    "error": null,
    "final_url": "https://elevenlabs.io/pricing/api"
+  },
+  "vapi": {
+   "url": "https://vapi.ai/pricing",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://vapi.ai/pricing"
   },
   "bland": {
    "url": "https://www.bland.ai/pricing",
@@ -1869,13 +1869,6 @@
    "error": null,
    "final_url": "https://www.bland.ai/pricing"
   },
-  "retell": {
-   "url": "https://www.retellai.com/pricing",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://www.retellai.com/pricing"
-  },
   "deepgram": {
    "url": "https://deepgram.com/pricing",
    "ok": true,
@@ -1883,26 +1876,19 @@
    "error": null,
    "final_url": "https://deepgram.com/pricing"
   },
+  "retell": {
+   "url": "https://www.retellai.com/pricing",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.retellai.com/pricing"
+  },
   "ultravox": {
    "url": "https://www.ultravox.ai/pricing",
    "ok": true,
    "status": 200,
    "error": null,
    "final_url": "https://www.ultravox.ai/pricing"
-  },
-  "livekit": {
-   "url": "https://livekit.io/pricing",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://livekit.com/pricing"
-  },
-  "openai_docs_md": {
-   "url": "https://platform.openai.com/docs/pricing.md",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://developers.openai.com/api/docs/pricing.md"
   },
   "synthflow": {
    "url": "https://synthflow.ai/pricing",
@@ -1918,12 +1904,33 @@
    "error": null,
    "final_url": "https://developers.openai.com/api/docs/pricing"
   },
+  "openai_docs_md": {
+   "url": "https://platform.openai.com/docs/pricing.md",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://developers.openai.com/api/docs/pricing.md"
+  },
+  "livekit": {
+   "url": "https://livekit.io/pricing",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://livekit.com/pricing"
+  },
   "openai_tts1": {
    "url": "https://developers.openai.com/api/docs/models/tts-1",
    "ok": true,
    "status": 200,
    "error": null,
    "final_url": "https://developers.openai.com/api/docs/models/tts-1"
+  },
+  "cartesia": {
+   "url": "https://cartesia.ai/pricing",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.cartesia.ai/pricing"
   },
   "assemblyai_md": {
    "url": "https://www.assemblyai.com/pricing.md",
@@ -1939,19 +1946,19 @@
    "error": null,
    "final_url": "https://developers.openai.com/api/docs/models/tts-1-hd"
   },
-  "cartesia": {
-   "url": "https://cartesia.ai/pricing",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://www.cartesia.ai/pricing"
-  },
   "assemblyai": {
    "url": "https://www.assemblyai.com/pricing",
    "ok": true,
    "status": 200,
    "error": null,
    "final_url": "https://www.assemblyai.com/pricing"
+  },
+  "openai_api": {
+   "url": "https://openai.com/api/pricing/",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://openai.com/business/pricing/#api"
   },
   "google_tts": {
    "url": "https://cloud.google.com/text-to-speech/pricing",
@@ -1967,33 +1974,12 @@
    "error": null,
    "final_url": "https://cloud.google.com/speech-to-text/pricing"
   },
-  "openai_api": {
-   "url": "https://openai.com/api/pricing/",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://openai.com/business/pricing/#api"
-  },
-  "aws_transcribe": {
-   "url": "https://aws.amazon.com/transcribe/pricing/",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://aws.amazon.com/transcribe/pricing/"
-  },
   "azure_speech": {
    "url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/speech-services/",
    "ok": true,
    "status": 200,
    "error": null,
    "final_url": "https://azure.microsoft.com/en-us/pricing/details/speech/"
-  },
-  "speechmatics_rates": {
-   "url": "https://www.speechmatics.com/pricing.md",
-   "ok": true,
-   "status": 200,
-   "error": null,
-   "final_url": "https://www.speechmatics.com/pricing.md"
   },
   "polly": {
    "url": "https://aws.amazon.com/polly/pricing/",
@@ -2002,12 +1988,19 @@
    "error": null,
    "final_url": "https://aws.amazon.com/polly/pricing/"
   },
-  "speechmatics": {
-   "url": "https://www.speechmatics.com/pricing",
+  "aws_transcribe": {
+   "url": "https://aws.amazon.com/transcribe/pricing/",
    "ok": true,
    "status": 200,
    "error": null,
-   "final_url": "https://www.speechmatics.com/pricing"
+   "final_url": "https://aws.amazon.com/transcribe/pricing/"
+  },
+  "speechmatics_rates": {
+   "url": "https://www.speechmatics.com/pricing.md",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.speechmatics.com/pricing.md"
   },
   "rev": {
    "url": "https://www.rev.ai/pricing",
@@ -2016,12 +2009,12 @@
    "error": null,
    "final_url": "https://www.rev.ai/pricing"
   },
-  "soniox": {
-   "url": "https://soniox.com/pricing",
+  "speechmatics": {
+   "url": "https://www.speechmatics.com/pricing",
    "ok": true,
    "status": 200,
    "error": null,
-   "final_url": "https://soniox.com/pricing"
+   "final_url": "https://www.speechmatics.com/pricing"
   },
   "fish_docs": {
    "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
@@ -2030,12 +2023,12 @@
    "error": null,
    "final_url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
   },
-  "gladia": {
-   "url": "https://www.gladia.io/pricing",
+  "soniox": {
+   "url": "https://soniox.com/pricing",
    "ok": true,
    "status": 200,
    "error": null,
-   "final_url": "https://www.gladia.io/pricing"
+   "final_url": "https://soniox.com/pricing"
   },
   "inworld": {
    "url": "https://inworld.ai/pricing",
@@ -2043,20 +2036,6 @@
    "status": 200,
    "error": null,
    "final_url": "https://inworld.ai/pricing"
-  },
-  "playht": {
-   "url": "https://play.ht/pricing/",
-   "ok": false,
-   "status": null,
-   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://play.ht/pricing/",
-   "final_url": null
-  },
-  "lmnt": {
-   "url": "https://www.lmnt.com/pricing",
-   "ok": false,
-   "status": 200,
-   "error": null,
-   "final_url": "https://www.lmnt.com/"
   },
   "fish_plans": {
    "url": "https://fish.audio/plan/",
@@ -2072,6 +2051,27 @@
    "error": null,
    "final_url": "https://www.rime.ai/pricing"
   },
+  "gladia": {
+   "url": "https://www.gladia.io/pricing",
+   "ok": true,
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.gladia.io/pricing"
+  },
+  "lmnt": {
+   "url": "https://www.lmnt.com/pricing",
+   "ok": false,
+   "status": 200,
+   "error": null,
+   "final_url": "https://www.lmnt.com/"
+  },
+  "playht": {
+   "url": "https://play.ht/pricing/",
+   "ok": false,
+   "status": null,
+   "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://play.ht/pricing/",
+   "final_url": null
+  },
   "hume": {
    "url": "https://www.hume.ai/pricing",
    "ok": true,
@@ -2080,16 +2080,24 @@
    "final_url": "https://www.hume.ai/"
   }
  },
- "changes_vs": "2026-12-06",
+ "changes_vs": "2026-12-07",
  "changes": [
+  {
+   "type": "status",
+   "key": "synthflow|agent|Synthflow enterprise minimum contract",
+   "old": "no_rate",
+   "new": "unknown",
+   "old_price": null,
+   "new_price": null
+  },
   {
    "type": "price",
    "key": "gladia|stt|Solaria-3 async",
-   "old": 0.00288,
-   "new": 0.002897,
+   "old": 0.002897,
+   "new": 0.002892,
    "old_high": null,
    "new_high": null,
-   "pct": 0.6
+   "pct": -0.2
   }
  ]
 }

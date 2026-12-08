@@ -1,5 +1,28 @@
 [
  {
+  "date": "2026-12-08",
+  "vs": "2026-12-07",
+  "changes": [
+   {
+    "type": "status",
+    "key": "synthflow|agent|Synthflow enterprise minimum contract",
+    "old": "no_rate",
+    "new": "unknown",
+    "old_price": null,
+    "new_price": null
+   },
+   {
+    "type": "price",
+    "key": "gladia|stt|Solaria-3 async",
+    "old": 0.002897,
+    "new": 0.002892,
+    "old_high": null,
+    "new_high": null,
+    "pct": -0.2
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "vs": "2026-12-06",
   "changes": [
