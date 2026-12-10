@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-09",
+ "vs": "2026-12-08",
+ "changes": [
+  {
+   "type": "status",
+   "key": "retell|agent|Retell voice agent, all-in range",
+   "old": "verified",
+   "new": "unknown",
+   "old_price": 0.07,
+   "new_price": null
+  },
+  {
+   "type": "status",
+   "key": "retell|agent|Retell Voice Infra (platform only)",
+   "old": "verified",
+   "new": "unknown",
+   "old_price": 0.055,
+   "new_price": null
+  },
+  {
+   "type": "status",
+   "key": "assemblyai|tts|AssemblyAI-TTS-1",
+   "old": "verified",
+   "new": "unknown",
+   "old_price": 15.0,
+   "new_price": null
+  },
+  {
+   "type": "price",
+   "key": "gladia|stt|Solaria-3 async",
+   "old": 0.002892,
+   "new": 0.003083,
+   "old_high": null,
+   "new_high": null,
+   "pct": 6.6
+  }
+ ]
+}
