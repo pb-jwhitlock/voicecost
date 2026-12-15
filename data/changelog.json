@@ -1,5 +1,44 @@
 [
  {
+  "date": "2026-12-15",
+  "vs": "2026-12-13",
+  "changes": [
+   {
+    "type": "status",
+    "key": "openai|stt|gpt-live-transcribe (streaming)",
+    "old": "verified",
+    "new": "unknown",
+    "old_price": 0.017,
+    "new_price": null
+   },
+   {
+    "type": "status",
+    "key": "openai|stt|gpt-transcribe (batch)",
+    "old": "verified",
+    "new": "unknown",
+    "old_price": 0.0045,
+    "new_price": null
+   },
+   {
+    "type": "status",
+    "key": "openai|stt|gpt-4o-mini-transcribe (estimated)",
+    "old": "verified",
+    "new": "unknown",
+    "old_price": 0.003,
+    "new_price": null
+   },
+   {
+    "type": "price",
+    "key": "gladia|stt|Solaria-3 async",
+    "old": 0.003066,
+    "new": 0.003047,
+    "old_high": null,
+    "new_high": null,
+    "pct": -0.6
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "vs": "2026-12-10",
   "changes": [
