@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-17",
+ "vs": "2026-12-16",
+ "changes": [
+  {
+   "type": "status",
+   "key": "bland|agent|Bland talk time (Start plan)",
+   "old": "verified",
+   "new": "unknown",
+   "old_price": 0.14,
+   "new_price": null
+  },
+  {
+   "type": "status",
+   "key": "bland|agent|Bland talk time (Build plan)",
+   "old": "verified",
+   "new": "unknown",
+   "old_price": 0.12,
+   "new_price": null
+  },
+  {
+   "type": "price",
+   "key": "gladia|stt|Solaria-3 async",
+   "old": 0.003033,
+   "new": 0.003035,
+   "old_high": null,
+   "new_high": null,
+   "pct": 0.1
+  },
+  {
+   "type": "price",
+   "key": "inworld|tts|TTS-2 (On-Demand)",
+   "old": 25.0,
+   "new": 20.0,
+   "old_high": null,
+   "new_high": null,
+   "pct": -20.0
+  },
+  {
+   "type": "price",
+   "key": "inworld|stt|STT 1 (On-Demand)",
+   "old": 0.0025,
+   "new": 0.001667,
+   "old_high": null,
+   "new_high": null,
+   "pct": -33.3
+  }
+ ]
+}
